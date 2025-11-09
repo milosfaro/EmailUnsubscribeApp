@@ -1,0 +1,33 @@
+{
+  "accounts": [
+    {
+      "name": "personal",
+      "email": "milos@mfaro.com",
+      "imap": "imap.mfaro.com",
+      "use_local_llm": true,
+      "smtp": {
+        "host": "smtp.mfaro.com",
+        "port": 587,
+        "username": "milos@mfaro.com",
+        "use_tls": true
+      },
+      "whitelist": ["friend@example.com"],
+      "blacklist": ["bad@scam.com"]
+    }
+  ],
+  "ollama": {
+    "url": "http://localhost:11434/api/generate",
+    "model": "llama3"
+  },
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "username": "notify@example.com",
+    "use_tls": true
+  },
+  "settings": {
+    "spam_threshold": 50,
+    "auto_unsubscribe_blacklist": true
+  }
+}
+
